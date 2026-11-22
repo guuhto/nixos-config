@@ -12,6 +12,7 @@
 
   # Mesh VPN to reach the homelab (roxy) from anywhere — see home/ssh.nix.
   services.netbird.enable = true;
+  security.pki.certificateFiles = [ ../certs/roxy-caddy-root.crt ];
 
   time.timeZone = "America/Sao_Paulo";
   i18n.defaultLocale = "pt_BR.UTF-8";
