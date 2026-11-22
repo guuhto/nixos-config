@@ -22,6 +22,13 @@
         identityFile = "~/.ssh/id_ed25519";
         addKeysToAgent = "yes";
       };
+      "roxy" = {
+        hostname = "roxy.netbird.cloud";
+        user = "gustavo";
+        identityFile = "~/.ssh/id_roxy";
+        identitiesOnly = true;
+        addKeysToAgent = "yes";
+      };
     };
   };
 }

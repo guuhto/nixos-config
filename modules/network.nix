@@ -10,6 +10,9 @@
     allowedUDPPorts = [ ];
   };
 
+  # Mesh VPN to reach the homelab (roxy) from anywhere — see home/ssh.nix.
+  services.netbird.enable = true;
+
   time.timeZone = "America/Sao_Paulo";
   i18n.defaultLocale = "pt_BR.UTF-8";
   i18n.extraLocaleSettings = {
