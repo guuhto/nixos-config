@@ -24,7 +24,7 @@ nixos/
 │   ├── desktop.nix
 │   ├── flatpak.nix
 │   ├── fonts.nix
-│   ├── network.nix
+│   ├── network.nix            # NetworkManager, firewall, NetBird
 │   ├── programs.nix
 │   ├── proton.nix             # Proton VPN + WireGuard tools
 │   ├── sops.nix
@@ -253,6 +253,7 @@ falls back to a plain background.
 | Wallpapers | Live in cloud storage, too large to vendor |
 | `/etc/nixos` link | Installer creates a real directory; replace it with a link to the flake |
 | Alpaca instance | Ollama (External) at `127.0.0.1:11434`, set in the app |
+| NetBird login | Run `netbird up` once per machine to join the mesh (reaches roxy) |
 | `virsh net-start default` | libvirt's default network isn't auto-started |
 
 ## Updating configuration
@@ -312,9 +313,9 @@ how Orca, opencode, dsh and Claude Code stay current.
 
 | Piece | Where | Notes |
 |---|---|---|
-| Ollama | `modules/ai.nix` | CPU only (Vega 8 iGPU has no ROCm). Capped at 12 GB RAM + 4 GB swap and auto-restarts, so an oversized model kills only Ollama |
+| Ollama | `modules/ai.nix` | CPU only (Vega 8 iGPU has no ROCm). Capped at 12 GB RAM + 2 GB swap and auto-restarts, so an oversized model kills only Ollama |
 | Models | `loadModels` | `gemma4:e2b` for daily use. `gpt-oss:20b` fits in 16 GB but is slow on CPU — close heavy apps first |
-| Alpaca | `home/packages.nix` | Overridden to add `pandas`, missing in nixpkgs 9.2.5. Drop the override once nixpkgs fixes it |
+| Alpaca | `home/packages.nix` | Built from the `nixpkgs-alpaca` input, pinned to 2026-11-05: its Python deps broke on unstable after that. Also overridden to add `pandas`. Drop both once unstable builds it again |
 | Orca, opencode, dsh, Claude Code | [`numtide/llm-agents.nix`](https://github.com/numtide/llm-agents.nix) | Flake input without `nixpkgs.follows` on purpose, so builds match `cache.numtide.com` |
 
 The GNOME **Orca screen reader** is disabled in `modules/desktop.nix`

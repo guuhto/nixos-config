@@ -1,8 +1,8 @@
 { config, pkgs, ... }:
 {
   imports = [
-    ./autostart.nix
     ./agentcraft.nix
+    ./autostart.nix
     ./dotfiles.nix
     ./git.nix
     ./java.nix
@@ -12,9 +12,6 @@
     ./rust.nix
     ./spotifyd.nix
     ./ssh.nix
-    ./spotifyd.nix
-    ./ssh.nix
-    ./variables.nix
     ./variables.nix
     ./xdg.nix
     ./zed/default.nix

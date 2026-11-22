@@ -45,10 +45,8 @@
       lualine-nvim
 
       nvim-autopairs
-
-       nvim-autopairs
-       nvim-tree-lua
-       nvim-web-devicons
+      nvim-tree-lua
+      nvim-web-devicons
     ];
 
     initLua = ''
