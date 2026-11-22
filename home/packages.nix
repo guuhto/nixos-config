@@ -1,15 +1,12 @@
 { pkgs, lib, inputs, ... }:
 let
   llm = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system};
-  alpacaPkgs = inputs.nixpkgs-alpaca.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
   home.packages = with pkgs; [
 
     # AI
-    (alpacaPkgs.alpaca.overridePythonAttrs (old: {
-      dependencies = (old.dependencies or [ ]) ++ [ alpacaPkgs.python3Packages.pandas ];
-    }))
+    alpaca
     llm.claude-code
     llm.dsh
     llm.opencode

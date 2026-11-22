@@ -9,9 +9,6 @@
     # No nixpkgs.follows on purpose: builds must match cache.numtide.com.
     llm-agents.url = "github:numtide/llm-agents.nix";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    # Alpaca only: its Python deps are broken on nixos-unstable after 2026-11-05.
-    # Pinned to the last revision that built; drop once unstable is fixed.
-    nixpkgs-alpaca.url = "github:NixOS/nixpkgs/f9a75f41be3a74eab55d3a7679d34ad6cc0da977";
     plasma-manager = {
       url = "github:nix-community/plasma-manager";
       inputs.home-manager.follows = "home-manager";
