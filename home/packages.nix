@@ -32,6 +32,8 @@ in
 
 
     # Gaming
+    faugus-launcher
+    heroic
     prismlauncher
 
     # Shell Utilities

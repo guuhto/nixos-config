@@ -6,6 +6,7 @@
     ./dotfiles.nix
     ./git.nix
     ./java.nix
+    ./node.nix
     ./nvim.nix
     ./packages.nix
     ./plasma.nix
