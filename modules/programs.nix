@@ -7,6 +7,7 @@ in
   programs.firefox.enable = true;
   programs.steam.enable = true;
   programs.openlogi.enable = true;
+  programs.linuxtoys.enable = true;
 
   # Lets prebuilt binaries run on NixOS. The library list covers the
   # Chromium that playwright-go downloads for GoAnime's SuperFlix source.
