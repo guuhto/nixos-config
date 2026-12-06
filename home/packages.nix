@@ -4,7 +4,7 @@ let
 in
 {
   home.packages = with pkgs; [
-
+  
     # AI
     alpaca
     llm.claude-code
@@ -29,7 +29,6 @@ in
     nodejs_22
     pyright
     (lib.hiPrio rust-analyzer)
-
 
     # Gaming
     faugus-launcher
@@ -57,8 +56,7 @@ in
     catdoc
     pandoc
     w3m
-   
-  
+     
     # Terminals
     kitty
     warp-terminal
@@ -95,6 +93,7 @@ in
 
     # App Center
     bazaar
+
     # Themes
     (callPackage ../pkgs/hatter-icons.nix { })
   ];

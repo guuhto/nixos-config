@@ -6,6 +6,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    linuxtoys = {
+      url = "github:psygreg/linuxtoys";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # No nixpkgs.follows on purpose: builds must match cache.numtide.com.
     llm-agents.url = "github:numtide/llm-agents.nix";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -21,7 +25,7 @@
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
   };
 
-  outputs = inputs@{ home-manager, nixpkgs, plasma-manager, self, sops-nix, spicetify-nix, ... }: {
+  outputs = inputs@{ home-manager, linuxtoys, nixpkgs, plasma-manager, self, sops-nix, spicetify-nix, ... }: {
     nixosConfigurations.gustavo-nixos = nixpkgs.lib.nixosSystem {
       specialArgs = {
         inherit inputs spicetify-nix;
@@ -30,6 +34,7 @@
         { nixpkgs.hostPlatform = "x86_64-linux"; }
         ./configuration.nix
         home-manager.nixosModules.home-manager
+        linuxtoys.nixosModules.default
         sops-nix.nixosModules.sops
         spicetify-nix.nixosModules.default
         {
