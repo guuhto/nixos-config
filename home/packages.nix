@@ -9,6 +9,8 @@ in
     alpaca
     llm.claude-code
     llm.dsh
+    llm.hermes-agent
+    llm.hermes-desktop
     llm.opencode
     llm.orca
 
@@ -23,6 +25,8 @@ in
     rustup
 
     # Development - LSPs
+    android-studio
+    android-tools
     clang-tools
     gopls
     jetbrains.datagrip
