@@ -46,7 +46,6 @@ in
     chafa
     eza
     fastfetch
-    fetch
     ffmpeg
     ffmpegthumbnailer
     fzf
