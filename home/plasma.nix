@@ -24,6 +24,16 @@
       titlebarButtons.right = [ "keep-above-windows" "on-all-desktops" ];
       virtualDesktops = { number = 1; rows = 1; };
     };
+    fonts = let
+      departure = size: { family = "DepartureMono Nerd Font Mono"; pointSize = size; };
+    in {
+      fixedWidth = departure 11;
+      general = departure 11;
+      menu = departure 11;
+      small = departure 8;
+      toolbar = departure 11;
+      windowTitle = departure 11;
+    };
     overrideConfig = false;
     workspace = {
       colorScheme = "CatppuccinMochaMauve";
