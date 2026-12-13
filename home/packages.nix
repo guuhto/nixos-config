@@ -45,6 +45,8 @@ in
     btop
     chafa
     eza
+    fastfetch
+    fetch
     ffmpeg
     ffmpegthumbnailer
     fzf
