@@ -4,7 +4,7 @@
     enable = true;
     settings = {
       user.name = "guuhto";
-      user.email = "gustavocorsino50@gmail.com";
+      user.email = "gustavocorsino@protonmail.com";
       init.defaultBranch = "main";
     };
   };

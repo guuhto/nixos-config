@@ -100,5 +100,7 @@ in
 
     # Themes
     (callPackage ../pkgs/hatter-icons.nix { })
+
+    feather
   ];
 }
