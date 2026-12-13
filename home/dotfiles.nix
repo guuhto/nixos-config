@@ -1,7 +1,6 @@
 { pkgs, ... }:
 {
   home.file = {
-    ".config/fastfetch".source = ../config/fastfetch;
     ".config/kitty/kitty.conf".source = ../config/kitty/kitty.conf;
     ".config/kitty/current-theme.conf".source = ../config/kitty/current-theme.conf;
     # nixpkgs ships the OpenLogi icon only as 1024x1024, a size hicolor does not

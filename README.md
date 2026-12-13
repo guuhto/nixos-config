@@ -53,7 +53,6 @@ nixos/
 │   └── zsh.nix
 └── config/                    # Dotfiles and vendored assets
     ├── p10k.zsh
-    ├── fastfetch/
     ├── kitty/
     ├── nnn/
     │   ├── bookmarks/
