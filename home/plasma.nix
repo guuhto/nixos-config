@@ -27,12 +27,12 @@
     fonts = let
       departure = size: { family = "DepartureMono Nerd Font Mono"; pointSize = size; };
     in {
-      fixedWidth = departure 11;
-      general = departure 11;
-      menu = departure 11;
+      fixedWidth = departure 10;
+      general = departure 10;
+      menu = departure 10;
       small = departure 8;
-      toolbar = departure 11;
-      windowTitle = departure 11;
+      toolbar = departure 10;
+      windowTitle = departure 10;
     };
     overrideConfig = false;
     workspace = {
