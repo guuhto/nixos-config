@@ -66,7 +66,6 @@ in
     warp-terminal
 
     # Office
-    obsidian
     libreoffice-qt
     qalculate-gtk
     thunderbird
