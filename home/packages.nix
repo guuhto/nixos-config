@@ -15,7 +15,6 @@ in
     llm.orca
 
     # Development - Tools
-    git
     gh
 
     # Development - Languages
@@ -54,7 +53,6 @@ in
     nnn
     poppler-utils
     sops
-    zsh-powerlevel10k
 
     # nnn Preview Dependencies
     catdoc
