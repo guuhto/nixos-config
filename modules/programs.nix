@@ -1,8 +1,5 @@
-{ pkgs, spicetify-nix, ... }:
+{ pkgs, ... }:
 
-let
-  spicePkgs = spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-in
 {
   programs.firefox.enable = true;
   programs.steam.enable = true;
@@ -37,13 +34,6 @@ in
     ];
   };
 
-  programs.spicetify = {
-    enable = true;
-    theme = spicePkgs.themes.text;
-    enabledCustomApps = with spicePkgs.apps; [
-      marketplace
-    ];
-  };
 
   programs.zsh.enable = true;
   users.defaultUserShell = pkgs.zsh;

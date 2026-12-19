@@ -22,13 +22,12 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
   };
 
-  outputs = inputs@{ home-manager, linuxtoys, nixpkgs, plasma-manager, self, sops-nix, spicetify-nix, ... }: {
+  outputs = inputs@{ home-manager, linuxtoys, nixpkgs, plasma-manager, self, sops-nix, ... }: {
     nixosConfigurations.gustavo-nixos = nixpkgs.lib.nixosSystem {
       specialArgs = {
-        inherit inputs spicetify-nix;
+        inherit inputs;
       };
       modules = [
         { nixpkgs.hostPlatform = "x86_64-linux"; }
@@ -36,7 +35,6 @@
         home-manager.nixosModules.home-manager
         linuxtoys.nixosModules.default
         sops-nix.nixosModules.sops
-        spicetify-nix.nixosModules.default
         {
           # A stray file in the way gets renamed instead of failing activation.
           home-manager.backupFileExtension = "hm-bak";

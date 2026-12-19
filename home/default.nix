@@ -7,7 +7,6 @@
     ./git.nix
     ./java.nix
     ./lid-display.nix
-    ./lid-display.nix
     ./node.nix
     ./nvim.nix
     ./packages.nix
