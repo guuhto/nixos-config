@@ -78,6 +78,7 @@ in
 
     # Music
     spotatui
+    spotify
     spotifyd
     strawberry
 
