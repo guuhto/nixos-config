@@ -78,7 +78,6 @@ in
     spotatui
     spotify
     spotifyd
-    strawberry
 
     # Communication
     discord
