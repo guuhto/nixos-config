@@ -28,7 +28,7 @@ in
     android-tools
     clang-tools
     gopls
-    jetbrains.datagrip
+    datagrip
     nodejs_22
     pyright
     (lib.hiPrio rust-analyzer)
@@ -71,7 +71,7 @@ in
     # Media
     gimp
     vlc
-    (pkgs.callPackage ../pkgs/goanime.nix { buildGoModule = pkgs.buildGo127Module; })
+    # (pkgs.callPackage ../pkgs/goanime.nix { buildGoModule = pkgs.buildGo127Module; })
     mpv
 
     # Music
