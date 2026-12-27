@@ -14,15 +14,14 @@ nixos/
 │   ├── rclone.conf            # rclone remotes (binary secret)
 │   └── users.yaml             # gustavo's password hash
 ├── pkgs/                      # Local packages not in nixpkgs
-│   ├── goanime.nix
-│   └── hatter-icons.nix       # Hatter icon theme, built from source
+│   └── goanime.nix            # Currently disabled (broken dependency)
 ├── modules/                   # System modules
 │   ├── ai.nix                 # Ollama (CPU only, memory-capped)
 │   ├── audio.nix
 │   ├── bluetooth.nix
 │   ├── boot.nix
 │   ├── desktop.nix
-│   ├── flatpak.nix
+│   ├── flatpak.nix            # Flathub, Obsidian, Proton Lumo
 │   ├── fonts.nix
 │   ├── network.nix            # NetworkManager, firewall, NetBird
 │   ├── programs.nix
@@ -37,6 +36,8 @@ nixos/
 │   ├── dotfiles.nix
 │   ├── git.nix
 │   ├── java.nix               # JDK 17/21/25 under ~/.jdks for Prism Launcher
+│   ├── lid-display.nix        # Laptop panel off when booting with the lid closed
+│   ├── node.nix
 │   ├── nvim.nix
 │   ├── packages.nix
 │   ├── plasma.nix
@@ -186,10 +187,7 @@ The Plasma style and window decoration are stock Breeze. The color scheme
 `config/plasma/`; the cursors come from nixpkgs. All of them are declared in
 `home/plasma.nix` and apply automatically.
 
-The icon theme, **Hatter-kde-dark** (by
-[Mibea](https://github.com/Mibea/Hatter)), is built by `pkgs/hatter-icons.nix`
-from the author's repository, with two fixes: coloured icons in file-manager
-sidebars and outline icons across the power menu.
+The icon theme, **Papirus-Dark**, comes from nixpkgs with `yaru` folders.
 
 Never apply a **Global Theme** afterwards: it overwrites icons, colors, style
 and decoration in one go.
