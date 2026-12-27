@@ -198,8 +198,8 @@ and decoration in one go.
 spotifyd authenticate
 ```
 
-Fill `config/spotatui/client.yml` with the client ID and secret from
-https://developer.spotify.com/dashboard — gitignored, not versioned.
+Fill `~/.config/spotatui/client.yml` with the client ID and secret from
+https://developer.spotify.com/dashboard — not versioned.
 
 **Reauthentication every 6 months:** since July 2026 Spotify expires refresh
 tokens 6 months after the original authorization; refreshing the access token
