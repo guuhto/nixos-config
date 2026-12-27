@@ -38,7 +38,7 @@
     workspace = {
       colorScheme = "CatppuccinMochaMauve";
       cursor.theme = "catppuccin-mocha-mauve-cursors";
-      iconTheme = "Hatter-kde-dark";
+      iconTheme = "Papirus-Dark";
       theme = "default";
       windowDecorations = {
         library = "org.kde.breeze";

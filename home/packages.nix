@@ -96,7 +96,7 @@ in
     bazaar
 
     # Themes
-    (callPackage ../pkgs/hatter-icons.nix { })
+    (papirus-icon-theme.override { color = "yaru"; })
 
     feather
   ];
