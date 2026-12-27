@@ -97,6 +97,7 @@ in
 
     # Themes
     (callPackage ../pkgs/hatter-icons.nix { })
+    (callPackage ../pkgs/luv-icons.nix { })
 
     feather
   ];

@@ -6,10 +6,6 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    linuxtoys = {
-      url = "github:psygreg/linuxtoys";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     # No nixpkgs.follows on purpose: builds must match cache.numtide.com.
     llm-agents.url = "github:numtide/llm-agents.nix";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -24,7 +20,7 @@
     };
   };
 
-  outputs = inputs@{ home-manager, linuxtoys, nixpkgs, plasma-manager, self, sops-nix, ... }: {
+  outputs = inputs@{ home-manager, nixpkgs, plasma-manager, self, sops-nix, ... }: {
     nixosConfigurations.gustavo-nixos = nixpkgs.lib.nixosSystem {
       specialArgs = {
         inherit inputs;
@@ -33,7 +29,6 @@
         { nixpkgs.hostPlatform = "x86_64-linux"; }
         ./configuration.nix
         home-manager.nixosModules.home-manager
-        linuxtoys.nixosModules.default
         sops-nix.nixosModules.sops
         {
           # A stray file in the way gets renamed instead of failing activation.
